@@ -18,7 +18,7 @@ const files = fs.readdirSync(postsDir).filter(f=>f.endsWith('.md'));
 const posts = files.map(file=>({file, ...matter(fs.readFileSync(path.join(postsDir,file),'utf8'))})).sort((a,b)=>String(b.data.date??'').localeCompare(String(a.data.date??'')));
 const cards=[];
 for (const post of posts) {
- const slug=path.basename(post.file,'.md');
+ const slug = path.basename(post.file, '.md').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
  if (!/^[a-z0-9-]+$/.test(slug)) throw new Error('Nume articol invalid: '+slug);
  const d=post.data, title=escape(d.title), description=escape(d.description), category=escape(d.category || 'Psihoterapie');
  const url='articol-'+slug+'.html';
