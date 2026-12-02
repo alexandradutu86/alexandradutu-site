@@ -1,10 +1,10 @@
 ---
 title: Este psihoterapia online la fel de eficientă ca terapia la cabinet?
 category: Psihoterapie online
-description: Psihoterapie online sau la cabinet? Despre conexiunea terapeutică, depășirea
-  distanței fizice și importanța unei relații în care să te simți înțeles, susținut
-  și validat.
-image: ''
+description: Psihoterapie online sau la cabinet? Despre conexiunea terapeutică,
+  depășirea distanței fizice și importanța unei relații în care să te simți
+  înțeles, susținut și validat.
+image: /images/blog/03.12-carti-psihologice-2-.jpg
 legacy_url: psihoterapia-online-sau-la-cabinet.html
 ---
 <p>Începerea unui proces terapeutic te poate aduce într-un punct în care sa faci o alegere: psihoterapie online sau terapie la cabinet? Care este mai eficiența?</p>
