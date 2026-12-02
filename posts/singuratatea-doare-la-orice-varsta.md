@@ -2,12 +2,12 @@
 title: Singurătatea doare la orice vârstă – Despre excludere și apartenență
 category: Emoții și relații
 description: Despre singurătatea provocată de excludere, în copilărie și la
-  maturitate, și despre gesturile prin care putem construi apartenență.
+  maturitate, și despre gesturile prin care putem construi apartenență. Liniștea
+  ce îmbracă singurătatea devine mult mai evidentă în contrast cu zgomotul celor
+  din jur.
 image: /images/blog/ma-simt-singura-1-.jpeg
 legacy_url: singuratatea-doare-la-orice-varsta.html
 ---
-<p>Liniștea ce îmbracă singurătatea devine mult mai evidentă în contrast cu zgomotul celor din jur.</p>
-
 <p>Liniștea care te sufocă devine mult mai apăsătoare în contrast cu zumzetul vieții care-și continuă netulburată cursul, cu sau fără tine. Momentul acela, în care liniștea te înăbușă și viața zumzăie în jur, dar fără tine, e clipa în care simți cum sufletul ți se deșiră fir cu fir, fără ca ceilalți să vadă, fără să le pese. Acela e momentul care desparte viața de… tot ce e după. Dar acela e și momentul în care te poți alege pe tine.</p>
 
 <p>Momentul acela l-am trăit! Momentul acela în care am simțit că viața merge mai departe cu mine sau fără mine. Am ales să meargă mai departe cu mine! Am ales și vreau să-ți spun un secret: și tu o poți face!</p>
