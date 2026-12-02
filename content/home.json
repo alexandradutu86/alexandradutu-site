@@ -13,36 +13,39 @@
     "f4": "Colegiul Psihologilor din România · Cod personal: 26347"
   },
   "s2": {
-    "f0": "Specializări profesionale",
+    "f0": "",
     "f1": "Trei perspective complementare, o abordare adaptată nevoilor tale.",
-    "f2": "Psihoterapie cognitiv-comportamentală (CBT)",
-    "f3": "O abordare orientată spre identificarea și modificarea tiparelor de gândire și comportament care contribuie la menținerea dificultăților emoționale.",
-    "f4": "Psihoterapie sistemică – cuplu, familie și copil",
+    "f2": "Psihoterapie cognitiv-comportamentală (CBT) \n\n* Universitatea Titu Maiorescu, București – master în Psihoterapie cognitiv-comportamentală, promoția 2016",
+    "f3": "O abordare orientată spre identificarea și modificarea tiparelor de gândire și comportament care contribuie la menținerea dificultăților emoționale.\n\n",
+    "f4": "Psihoterapie sistemică – cuplu, familie și copil\n* Asociația de Consiliere și Terapie a Familiei din România (2021)",
     "f5": "Explorează relațiile, dinamica familială și modul în care interacțiunile influențează starea emoțională și comportamentul.",
-    "f6": "Psihoterapie interpersonală (IPT)",
+    "f6": "Psihoterapie interpersonală (IPT) ",
     "f7": "Pune accent pe relațiile interpersonale, schimbările de rol, pierderile și dificultățile de comunicare."
   },
   "s3": {
+    "f10": "Gestionarea emoțiilor",
+    "f11": "Traumă și experiențe de viață dificile",
+    "f12": "Terapie de cuplu",
+    "f13": "Conflicte familiale",
+    "f14": "Dificultăți emoționale și comportamentale la copii",
     "f0": "Servicii și arii de intervenție",
+    "f15": "Dificultăți specifice adolescenței",
     "f1": "Psihoterapie pentru copii de la 6 ani, adolescenți, adulți, cupluri și familii.",
+    "f16": "Pregătire emoțională pentru examene",
     "f2": "Anxietate",
+    "f17": "Adaptarea la schimbări importante de viață",
     "f3": "Depresie",
     "f4": "Atacuri de panică",
     "f5": "Tulburare de personalitate borderline",
     "f6": "Doliu și pierdere",
     "f7": "Stres și epuizare emoțională (burnout)",
     "f8": "Stimă de sine și încredere în sine",
-    "f9": "Dificultăți de relaționare",
-    "f10": "Gestionarea emoțiilor",
-    "f11": "Traumă și experiențe de viață dificile",
-    "f12": "Terapie de cuplu",
-    "f13": "Conflicte familiale",
-    "f14": "Dificultăți emoționale și comportamentale la copii",
-    "f15": "Dificultăți specifice adolescenței",
-    "f16": "Pregătire emoțională pentru examene",
-    "f17": "Adaptarea la schimbări importante de viață"
+    "f9": "Dificultăți de relaționare"
   },
   "s4": {
+    "f10": "/images/pagina-4-10.jpg",
+    "f11": "Copii de la 6 ani",
+    "f12": "Sprijin adaptat vârstei copilului, pentru gestionarea emoțiilor, dificultăților comportamentale și relaționale.",
     "f0": "Psihoterapie pentru adulți, cuplu și familie, adolescenți și copii",
     "f1": "/images/pagina-4-1.jpg",
     "f2": "Adulți",
@@ -52,10 +55,7 @@
     "f6": "Un cadru pentru comunicare, înțelegerea conflictelor și dezvoltarea unor modalități constructive de interacțiune.",
     "f7": "/images/pagina-4-7.jpg",
     "f8": "Adolescenți",
-    "f9": "Explorarea emoțiilor, identității, relațiilor cu familia și colegii și a presiunii școlare.",
-    "f10": "/images/pagina-4-10.jpg",
-    "f11": "Copii de la 6 ani",
-    "f12": "Sprijin adaptat vârstei copilului, pentru gestionarea emoțiilor, dificultăților comportamentale și relaționale."
+    "f9": "Explorarea emoțiilor, identității, relațiilor cu familia și colegii și a presiunii școlare."
   },
   "s5": {
     "f0": "O abordare adaptată fiecărei persoane",
@@ -64,6 +64,8 @@
     "f3": "Relația terapeutică se construiește pe confidențialitate, respect, colaborare și acceptare, într-un cadru profesional și lipsit de judecată."
   },
   "s6": {
+    "f10": "Online",
+    "f11": "Ședințe de psihoterapie online, prin apel video, într-un cadru confidențial.",
     "f0": "Un proces construit împreună.",
     "f1": "Nu trebuie să știi de la început ce ai de spus sau de unde să începi.",
     "f2": "Ne cunoaștem",
@@ -73,9 +75,7 @@
     "f6": "Construim",
     "f7": "Construim relația terapeutică și recadrăm aspectele disfuncționale ale vieții.",
     "f8": "La cabinet",
-    "f9": "Ședințe față în față la Strada Râmnicu Vâlcea nr. 3, bloc 4, scara A, Sector 3, București.",
-    "f10": "Online",
-    "f11": "Ședințe de psihoterapie online, prin apel video, într-un cadru confidențial."
+    "f9": "Ședințe față în față la Strada Râmnicu Vâlcea nr. 3, bloc 4, scara A, Sector 3, București."
   },
   "s8": {
     "f0": "Tarife psihoterapie",
