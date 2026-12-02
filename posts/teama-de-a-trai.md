@@ -1,9 +1,9 @@
 ---
 title: Teama de a trăi – Curajul de a păși în necunoscut
 category: Anxietate și dezvoltare personală
-description: Despre teama de necunoscut, intuiție și curajul de a depăși obstacolele,
-  pornind de la poveștile copilăriei.
-image: ''
+description: Despre teama de necunoscut, intuiție și curajul de a depăși
+  obstacolele, pornind de la poveștile copilăriei.
+image: /images/blog/13.02-frica-de-esec-1-.jpeg
 legacy_url: teama-de-a-trai.html
 ---
 <p>Citesc de câteva zile împreună cu Karl „Povești nemuritoare”. Procesul e interesant, însă m-a ajutat să conștientizez impactul poveștilor vechi și modul în care acestea ne pregăteau pentru viață. Perspectivele sunt multe, însă vreau să mă opresc asupra a trei idei:</p>
