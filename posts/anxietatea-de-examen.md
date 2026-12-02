@@ -1,9 +1,9 @@
 ---
-title: 'Anxietatea de examen: când învățatul devine un proces terapeutic'
+title: "Anxietatea de examen: când învățatul devine un proces terapeutic"
 category: Anxietate și examene
-description: Cum pot deveni învățarea și pregătirea pentru examene procese adaptate
-  emoțiilor, timpului și obiectivelor personale.
-image: ''
+description: Cum pot deveni învățarea și pregătirea pentru examene procese
+  adaptate emoțiilor, timpului și obiectivelor personale.
+image: /images/blog/pexels-karolina-grabowska-8003527.jpg
 legacy_url: anxietatea-de-examen.html
 ---
 <p>Învățatul este un proces, la fel ca și terapia. De fapt, aș putea spune că, la fel ca și scrisul, învățatul poate fi terapeutic.</p>
