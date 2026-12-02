@@ -1,9 +1,9 @@
 ---
 title: Manifestarea iubirii și așteptările în funcție de generații
 category: Familie și parenting
-description: Cum exprimă generațiile iubirea și de ce copiii au nevoie de prezență,
-  nu doar de lucruri materiale.
-image: ''
+description: Cum exprimă generațiile iubirea și de ce copiii au nevoie de
+  prezență, nu doar de lucruri materiale.
+image: /images/blog/03.03-romane-de-dragoste-1-.jpeg
 legacy_url: manifestarea-iubirii-intre-generatii.html
 ---
 <p>Iubirea este una dintre emoțiile cele mai intens dezbătute în cabinetul unui psihoterapeut:</p>
