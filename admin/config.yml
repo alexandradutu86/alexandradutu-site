@@ -10,7 +10,9 @@ backend:
 locale: ro
 media_folder: "images/blog"
 public_folder: "/images/blog"
-
+slug:
+  encoding: "ascii"
+  clean_accents: true
 collections:
   - name: "articole"
     label: "Articole blog"
