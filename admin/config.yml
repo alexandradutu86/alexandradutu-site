@@ -8,25 +8,379 @@ backend:
   auth_token_endpoint: /sites/2f745fa6-1157-429f-a086-9357f494baca/token
   gateway_url: https://gateway.decapbridge.com
 locale: ro
-media_folder: "images/blog"
-public_folder: "/images/blog"
-slug:
-  encoding: "ascii"
-  clean_accents: true
+media_folder: images/blog
+public_folder: /images/blog
 collections:
-  - name: "articole"
-    label: "Articole blog"
-    label_singular: "Articol"
-    folder: "posts"
-    create: true
-    delete: true
-    slug: "{{slug}}"
-    extension: "md"
-    format: "frontmatter"
+- name: articole
+  label: Articole blog
+  label_singular: Articol
+  folder: posts
+  create: true
+  delete: true
+  slug: '{{slug}}'
+  extension: md
+  format: frontmatter
+  fields:
+  - label: Titlu
+    name: title
+    widget: string
+  - label: Data publicării
+    name: date
+    widget: datetime
+    format: YYYY-MM-DDTHH:mm:ssZ
+    required: false
+  - label: Categorie
+    name: category
+    widget: string
+    required: false
+  - label: Descriere scurtă
+    name: description
+    widget: text
+  - label: Fotografie
+    name: image
+    widget: image
+    required: false
+  - label: Adresa originala (nu modifica)
+    name: legacy_url
+    widget: hidden
+    required: false
+  - label: Conținut
+    name: body
+    widget: markdown
+- name: pagini
+  label: Pagini site
+  files:
+  - name: home
+    label: Pagina principala
+    file: content/home.json
+    format: json
     fields:
-      - {label: "Titlu", name: "title", widget: "string"}
-      - {label: "Data publicării", name: "date", widget: "datetime", format: "YYYY-MM-DDTHH:mm:ssZ"}
-      - {label: "Categorie", name: "category", widget: "string", required: false}
-      - {label: "Descriere scurtă", name: "description", widget: "text"}
-      - {label: "Fotografie", name: "image", widget: "image", required: false}
-      - {label: "Conținut", name: "body", widget: "markdown"}
+    - label: Introducere
+      name: s0
+      widget: object
+      fields:
+      - label: Alexandra Duțu | Psihoterapeut București
+        name: f0
+        widget: text
+        required: false
+      - label: Un spațiu în care poți fi tu. Uneori, primul pas nu este să ai to
+        name: f1
+        widget: text
+        required: false
+      - label: Fotografie 3
+        name: f2
+        widget: image
+        required: false
+      - label: „Schimbarea începe cu felul în care ne întâlnim cu noi înșine.”
+        name: f3
+        widget: text
+        required: false
+    - label: Despre
+      name: s1
+      widget: object
+      fields:
+      - label: Fiecare poveste merită ascultată.
+        name: f0
+        widget: text
+        required: false
+      - label: 'Sunt Alexandra Duțu, psihoterapeut autonom. Fiecare persoană are '
+        name: f1
+        widget: text
+        required: false
+      - label: Psihoterapia oferă un spațiu bazat pe încredere, empatie și respe
+        name: f2
+        widget: text
+        required: false
+      - label: Procesul terapeutic este adaptat nevoilor individuale și urmăreșt
+        name: f3
+        widget: text
+        required: false
+      - label: 'Colegiul Psihologilor din România · Cod personal: 26347'
+        name: f4
+        widget: text
+        required: false
+    - label: Specializari
+      name: s2
+      widget: object
+      fields:
+      - label: Specializări profesionale
+        name: f0
+        widget: text
+        required: false
+      - label: Trei perspective complementare, o abordare adaptată nevoilor tale
+        name: f1
+        widget: text
+        required: false
+      - label: Psihoterapie cognitiv-comportamentală (CBT)
+        name: f2
+        widget: text
+        required: false
+      - label: 'O abordare orientată spre identificarea și modificarea tiparelor '
+        name: f3
+        widget: text
+        required: false
+      - label: Psihoterapie sistemică – cuplu, familie și copil
+        name: f4
+        widget: text
+        required: false
+      - label: Explorează relațiile, dinamica familială și modul în care interac
+        name: f5
+        widget: text
+        required: false
+      - label: Psihoterapie interpersonală (IPT)
+        name: f6
+        widget: text
+        required: false
+      - label: Pune accent pe relațiile interpersonale, schimbările de rol, pier
+        name: f7
+        widget: text
+        required: false
+    - label: Servicii
+      name: s3
+      widget: object
+      fields:
+      - label: Servicii și arii de intervenție
+        name: f0
+        widget: text
+        required: false
+      - label: Psihoterapie pentru copii de la 6 ani, adolescenți, adulți, cuplu
+        name: f1
+        widget: text
+        required: false
+      - label: Anxietate
+        name: f2
+        widget: text
+        required: false
+      - label: Depresie
+        name: f3
+        widget: text
+        required: false
+      - label: Atacuri de panică
+        name: f4
+        widget: text
+        required: false
+      - label: Tulburare de personalitate borderline
+        name: f5
+        widget: text
+        required: false
+      - label: Doliu și pierdere
+        name: f6
+        widget: text
+        required: false
+      - label: Stres și epuizare emoțională (burnout)
+        name: f7
+        widget: text
+        required: false
+      - label: Stimă de sine și încredere în sine
+        name: f8
+        widget: text
+        required: false
+      - label: Dificultăți de relaționare
+        name: f9
+        widget: text
+        required: false
+      - label: Gestionarea emoțiilor
+        name: f10
+        widget: text
+        required: false
+      - label: Traumă și experiențe de viață dificile
+        name: f11
+        widget: text
+        required: false
+      - label: Terapie de cuplu
+        name: f12
+        widget: text
+        required: false
+      - label: Conflicte familiale
+        name: f13
+        widget: text
+        required: false
+      - label: Dificultăți emoționale și comportamentale la copii
+        name: f14
+        widget: text
+        required: false
+      - label: Dificultăți specifice adolescenței
+        name: f15
+        widget: text
+        required: false
+      - label: Pregătire emoțională pentru examene
+        name: f16
+        widget: text
+        required: false
+      - label: Adaptarea la schimbări importante de viață
+        name: f17
+        widget: text
+        required: false
+    - label: Pentru-cine
+      name: s4
+      widget: object
+      fields:
+      - label: Psihoterapie pentru adulți, cuplu și familie, adolescenți și copi
+        name: f0
+        widget: text
+        required: false
+      - label: Fotografie 2
+        name: f1
+        widget: image
+        required: false
+      - label: Adulți
+        name: f2
+        widget: text
+        required: false
+      - label: Psihoterapie individuală pentru anxietate, depresie, stres, pierd
+        name: f3
+        widget: text
+        required: false
+      - label: Fotografie 5
+        name: f4
+        widget: image
+        required: false
+      - label: Cuplu și familie
+        name: f5
+        widget: text
+        required: false
+      - label: Un cadru pentru comunicare, înțelegerea conflictelor și dezvoltar
+        name: f6
+        widget: text
+        required: false
+      - label: Fotografie 8
+        name: f7
+        widget: image
+        required: false
+      - label: Adolescenți
+        name: f8
+        widget: text
+        required: false
+      - label: Explorarea emoțiilor, identității, relațiilor cu familia și coleg
+        name: f9
+        widget: text
+        required: false
+      - label: Fotografie 11
+        name: f10
+        widget: image
+        required: false
+      - label: Copii de la 6 ani
+        name: f11
+        widget: text
+        required: false
+      - label: 'Sprijin adaptat vârstei copilului, pentru gestionarea emoțiilor, '
+        name: f12
+        widget: text
+        required: false
+    - label: Abordare
+      name: s5
+      widget: object
+      fields:
+      - label: O abordare adaptată fiecărei persoane
+        name: f0
+        widget: text
+        required: false
+      - label: Nu există o soluție universală pentru dificultățile emoționale. F
+        name: f1
+        widget: text
+        required: false
+      - label: 'Integrarea perspectivelor cognitiv-comportamentală, sistemică și '
+        name: f2
+        widget: text
+        required: false
+      - label: Relația terapeutică se construiește pe confidențialitate, respect
+        name: f3
+        widget: text
+        required: false
+    - label: Proces
+      name: s6
+      widget: object
+      fields:
+      - label: Un proces construit împreună.
+        name: f0
+        widget: text
+        required: false
+      - label: Nu trebuie să știi de la început ce ai de spus sau de unde să înc
+        name: f1
+        widget: text
+        required: false
+      - label: Ne cunoaștem
+        name: f2
+        widget: text
+        required: false
+      - label: 'Discutăm despre ceea ce te aduce în terapie și despre ce ai avea '
+        name: f3
+        widget: text
+        required: false
+      - label: Înțelegem
+        name: f4
+        widget: text
+        required: false
+      - label: Explorăm experiențele, emoțiile și tiparele relevante pentru difi
+        name: f5
+        widget: text
+        required: false
+      - label: Construim
+        name: f6
+        widget: text
+        required: false
+      - label: Construim relația terapeutică și recadrăm aspectele disfuncțional
+        name: f7
+        widget: text
+        required: false
+      - label: La cabinet
+        name: f8
+        widget: text
+        required: false
+      - label: Ședințe față în față la Strada Râmnicu Vâlcea nr. 3, bloc 4, scar
+        name: f9
+        widget: text
+        required: false
+      - label: Online
+        name: f10
+        widget: text
+        required: false
+      - label: Ședințe de psihoterapie online, prin apel video, într-un cadru co
+        name: f11
+        widget: text
+        required: false
+    - label: Tarife
+      name: s8
+      widget: object
+      fields:
+      - label: Tarife psihoterapie
+        name: f0
+        widget: text
+        required: false
+      - label: Psihoterapie individuală
+        name: f1
+        widget: text
+        required: false
+      - label: Ședință individuală
+        name: f2
+        widget: text
+        required: false
+      - label: Terapie de cuplu și familie
+        name: f3
+        widget: text
+        required: false
+      - label: Ședință de cuplu sau familie
+        name: f4
+        widget: text
+        required: false
+    - label: Contact
+      name: s9
+      widget: object
+      fields:
+      - label: Poate că acesta este începutul.
+        name: f0
+        widget: text
+        required: false
+      - label: Pentru informații sau pentru a stabili o primă întâlnire, mă poți
+        name: f1
+        widget: text
+        required: false
+    - label: Titlu SEO
+      name: seo0
+      widget: string
+    - label: Descriere SEO
+      name: seo1
+      widget: string
+slug:
+  encoding: ascii
+  clean_accents: true
