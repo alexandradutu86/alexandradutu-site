@@ -15,6 +15,24 @@
     "f6": "Imagine ilustrativă · Un spațiu de siguranță, încredere și autenticitate.",
     "f7": "Interior luminos, în nuanțe calde – imagine ilustrativă"
   },
+  "studii": [
+    {
+      "titlu": "Formare în psihoterapie interpersonală (IPT)",
+      "detalii": ""
+    },
+    {
+      "titlu": "Universitatea din București – Facultatea de Filosofie",
+      "detalii": "Master în Consiliere filosofică – în curs, anul I"
+    },
+    {
+      "titlu": "Universitatea Titu Maiorescu, București",
+      "detalii": "Master în Psihoterapie cognitiv-comportamentală – promoția 2016"
+    },
+    {
+      "titlu": "Școala Națională de Studii Politice și Administrative (SNSPA), București",
+      "detalii": "Facultatea de psihologie – promoția 2015"
+    }
+  ],
   "s2": {
     "f0": "",
     "f1": "Trei perspective complementare, o abordare adaptată nevoilor tale.",
@@ -94,23 +112,5 @@
     "f1": "Pentru informații sau pentru a stabili o primă întâlnire, mă poți contacta telefonic. Ședințele au loc la cabinet sau online."
   },
   "seo0": "Alexandra Duțu | Psihoterapeut București",
-  "seo1": "Psihoterapie cognitiv-comportamentală, sistemică și interpersonală în București. Terapie pentru copii, adolescenți, adulți și cupluri.",
-  "studii": [
-    {
-      "titlu": "Formare în psihoterapie interpersonală (IPT)",
-      "detalii": ""
-    },
-    {
-      "titlu": "Universitatea din București – Facultatea de Filosofie",
-      "detalii": "Master în Consiliere filosofică – în curs, anul I"
-    },
-    {
-      "titlu": "Universitatea Titu Maiorescu, București",
-      "detalii": "Master în Psihoterapie cognitiv-comportamentală – promoția 2016"
-    },
-    {
-      "titlu": "Școala Națională de Studii Politice și Administrative (SNSPA), București",
-      "detalii": "Studii de psihologie – promoția 2015"
-    }
-  ]
+  "seo1": "Psihoterapie cognitiv-comportamentală, sistemică și interpersonală în București. Terapie pentru copii, adolescenți, adulți și cupluri."
 }
