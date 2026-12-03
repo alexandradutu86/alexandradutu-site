@@ -38,5 +38,6 @@ const home = JSON.parse(fs.readFileSync(path.join(root,'content/home.json'),'utf
 let page = fs.readFileSync(path.join(root,'templates/index.html'),'utf8');
 const originals = JSON.parse(fs.readFileSync(path.join(root,'templates/home-original.json'),'utf8'));
 page = page.replace(/CMS_(\d+)_(f\d+)_TOKEN/g, (_,i,k)=>{ const v=home['s'+i]?.[k] ?? ''; const o=originals[i+'_'+k]; return o && o.text===v ? o.html : escape(v); });
+page = page.replace('CMS_EDUCATION_TOKEN', (Array.isArray(home.studii) ? home.studii : []).map(item => `<li><strong>${escape(item.titlu)}</strong>${item.detalii ? `<span>${escape(item.detalii)}</span>` : ''}</li>`).join(''));
 page = page.replace(/CMS_SEO_(\d+)_TOKEN/g, (_,i)=>escape(home['seo'+i] ?? ''));
 fs.writeFileSync(path.join(root,'index.html'),page);

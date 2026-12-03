@@ -82,12 +82,32 @@
     "f1": "Psihoterapie individuală",
     "f2": "Ședință individuală",
     "f3": "Terapie de cuplu și familie",
-    "f4": "Ședință de cuplu sau familie"
+    "f4": "Ședință de cuplu sau familie",
+    "f5": "200",
+    "f6": "350"
   },
   "s9": {
     "f0": "Poate că acesta este începutul.",
     "f1": "Pentru informații sau pentru a stabili o primă întâlnire, mă poți contacta telefonic. Ședințele au loc la cabinet sau online."
   },
   "seo0": "Alexandra Duțu | Psihoterapeut București",
-  "seo1": "Psihoterapie cognitiv-comportamentală, sistemică și interpersonală în București. Terapie pentru copii, adolescenți, adulți și cupluri."
+  "seo1": "Psihoterapie cognitiv-comportamentală, sistemică și interpersonală în București. Terapie pentru copii, adolescenți, adulți și cupluri.",
+  "studii": [
+    {
+      "titlu": "Formare în psihoterapie interpersonală (IPT)",
+      "detalii": ""
+    },
+    {
+      "titlu": "Universitatea din București – Facultatea de Filosofie",
+      "detalii": "Master în Consiliere filosofică – în curs, anul I"
+    },
+    {
+      "titlu": "Universitatea Titu Maiorescu, București",
+      "detalii": "Master în Psihoterapie cognitiv-comportamentală – promoția 2016"
+    },
+    {
+      "titlu": "Școala Națională de Studii Politice și Administrative (SNSPA), București",
+      "detalii": "Studii de psihologie – promoția 2015"
+    }
+  ]
 }

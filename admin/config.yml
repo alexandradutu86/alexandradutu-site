@@ -99,6 +99,18 @@ collections:
         name: f4
         widget: text
         required: false
+    - label: Studii și formări profesionale
+      name: studii
+      widget: list
+      required: false
+      fields:
+      - label: Instituție sau formare
+        name: titlu
+        widget: string
+      - label: Specializare și an
+        name: detalii
+        widget: string
+        required: false
     - label: Specializari
       name: s2
       widget: object
@@ -363,6 +375,12 @@ collections:
         name: f4
         widget: text
         required: false
+      - label: Tarif individual (lei)
+        name: f5
+        widget: string
+      - label: Tarif cuplu și familie (lei)
+        name: f6
+        widget: string
     - label: Contact
       name: s9
       widget: object
