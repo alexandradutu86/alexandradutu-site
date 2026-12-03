@@ -99,6 +99,18 @@ collections:
         name: f4
         widget: text
         required: false
+      - label: Fotografie de prezentare
+        name: f5
+        widget: image
+        required: false
+      - label: Text sub fotografie
+        name: f6
+        widget: string
+        required: false
+      - label: Text alternativ al fotografiei
+        name: f7
+        widget: string
+        required: false
     - label: Studii și formări profesionale
       name: studii
       widget: list
